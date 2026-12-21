@@ -1,6 +1,6 @@
 # ParrotPuzzle 🦜
 
-**[▶ Play](https://cuneytinann.github.io/ParrotPuzzle/)**
+**[▶ Play](https://cuneytinan.github.io/ParrotPuzzle/)**
 
 *English below · [Türkçe](#türkçe)*
 
@@ -18,7 +18,7 @@ If you get stuck, every mission has step-by-step hints. After you solve one, you
 
 ## Türkçe
 
-**[▶ Oyna](https://cuneytinann.github.io/ParrotPuzzle/)**
+**[▶ Oyna](https://cuneytinan.github.io/ParrotPuzzle/)**
 
 Normal satranç kurallarıyla bir bota karşı oynanan bir oyun. Farkı, ölçtüğü şeyde. Bu botu daha derin hesaplayarak yenemezsin, Elo puanın da pek işe yaramaz. Bot basit ve sabit bir algoritmayla oynuyor ve bu algoritmanın ne olduğunu kimse sana söylemeyecek. Onu, bota karşı oynayarak kendin keşfetmen gerekiyor.
 
